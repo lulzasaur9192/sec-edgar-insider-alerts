@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEC EDGAR API — Algorithmic Trading Data Feed</title>
+    <meta name="description" content="Real-time Form 4 insider filing data API for quantitative trading strategies. 2-5 minute latency from filing to API.">
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "SEC EDGAR Alerts API",
+        "description": "High-speed insider trading data feed for algorithmic strategies"
+    }
+    </script>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+        .hero { background: linear-gradient(135deg, #0d47a1 0%, #1565c0 100%); color: white; padding: 3rem 2rem; border-radius: 8px; margin-bottom: 2rem; }
+        h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .tagline { font-size: 1.2rem; opacity: 0.9; margin-bottom: 2rem; }
+        .cta-button { 
+            display: inline-block; 
+            background: #fff; 
+            color: #0d47a1; 
+            padding: 12px 24px; 
+            border-radius: 4px; 
+            text-decoration: none; 
+            font-weight: 600; 
+            margin-right: 10px;
+        }
+        .cta-button:hover { opacity: 0.9; }
+        .problem { background: #f5f5f5; padding: 2rem; border-radius: 8px; margin-bottom: 2rem; }
+        .problem h2 { margin-bottom: 1rem; color: #0d47a1; }
+        .solution { margin-bottom: 2rem; }
+        .solution h2 { margin-bottom: 1rem; color: #0d47a1; }
+        .code-block { background: #282c34; color: #abb2bf; padding: 1rem; border-radius: 4px; overflow-x: auto; font-family: 'Courier New', monospace; font-size: 0.9rem; margin: 1rem 0; }
+        .footer { text-align: center; padding-top: 2rem; border-top: 1px solid #ddd; color: #666; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>Insider Data for Algorithmic Trading</h1>
+            <p class="tagline">2-5 minute latency SEC Form 4 data feed. Stream insider transactions directly into your trading algo.</p>
+            <a href="https://rapidapi.com/lulzasaur9192/api/sec-edgar-alerts?utm_source=intent-page&utm_medium=landing&utm_campaign=sec-edgar-quant" class="cta-button">Get API Access</a>
+            <a href="https://www.postman.com/lulzasaur/collections/sec-edgar-alerts" class="cta-button" style="background: rgba(255,255,255,0.2); border: 1px solid white;">View Postman Collection</a>
+        </div>
+
+        <div class="problem">
+            <h2>The Data Gap: Form 4 Filings Are Raw & Async</h2>
+            <p>Building insider-transaction algos requires:</p>
+            <ul style="margin-left: 1.5rem; margin-top: 1rem;">
+                <li>Real-time Form 4 parsing (not HTML scraping)</li>
+                <li>Structured transaction data (insider name, title, ticker, shares, price)</li>
+                <li>Low latency — filing to your algo in minutes, not hours</li>
+                <li>Webhooks or polling — your choice of integration</li>
+            </ul>
+        </div>
+
+        <div class="solution">
+            <h2>The Solution: SEC EDGAR Alerts API</h2>
+            <p>Structured, real-time Form 4 data. Parse insider transactions by company, officer title, transaction type, and more.</p>
+            
+            <h3 style="margin-top: 1.5rem; margin-bottom: 0.5rem;">Integration Example</h3>
+            <div class="code-block">
+// Webhook — get Form 4s as they file
+POST /webhook with:
+  { ticker, insider_name, title, transaction_type, shares, price, timestamp }
+
+// Or poll with pagination
+GET /insider-activity?start_date=2026-01-01&ticker=AAPL&offset=0&limit=100
+            </div>
+
+            <h3 style="margin-top: 1.5rem; margin-bottom: 0.5rem;">Quant Strategy Use Cases</h3>
+            <ul style="margin-left: 1.5rem;">
+                <li><strong>Event-based strategies</strong> — Trade on insider buy signals within seconds</li>
+                <li><strong>Insider correlation models</strong> — Build ML models on historic insider patterns</li>
+                <li><strong>Sector rotation signals</strong> — Detect insider accumulation across sectors</li>
+                <li><strong>Earnings alpha</strong> — Insider buys pre-earnings often outperform</li>
+            </ul>
+        </div>
+
+        <div style="background: #efefef; padding: 2rem; border-radius: 8px; margin-bottom: 2rem; text-align: center;">
+            <h2 style="margin-bottom: 1rem;">Power Your Quantitative Models</h2>
+            <p style="margin-bottom: 1rem;">Structured data feed. Low latency. Scalable to 1000s of requests/day.</p>
+            <a href="https://rapidapi.com/lulzasaur9192/api/sec-edgar-alerts?utm_source=intent-page&utm_medium=cta&utm_campaign=sec-edgar-quant" class="cta-button">Start Building</a>
+        </div>
+
+        <div class="footer">
+            <p>SEC EDGAR Alerts API • 2-5min Latency • Structured Form 4 Data • Webhooks Available • <a href="https://github.com/lulzasaur9192/sec-edgar-insider-alerts" style="color: #0d47a1;">Source</a></p>
+        </div>
+    </div>
+</body>
+</html>

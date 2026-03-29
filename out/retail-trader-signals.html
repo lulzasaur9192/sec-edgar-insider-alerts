@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEC Insider Trading Alerts API — Real-Time Trading Signals</title>
+    <meta name="description" content="Get real-time insider buy/sell signals from SEC filings. Build trading bots and alerts around insider activity.">
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "SEC EDGAR Alerts API",
+        "description": "Real-time insider trading alerts from SEC filings",
+        "applicationCategory": "FinanceApplication"
+    }
+    </script>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+        .hero { background: linear-gradient(135deg, #1a237e 0%, #00897b 100%); color: white; padding: 3rem 2rem; border-radius: 8px; margin-bottom: 2rem; }
+        h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .tagline { font-size: 1.2rem; opacity: 0.9; margin-bottom: 2rem; }
+        .cta-button { 
+            display: inline-block; 
+            background: #fff; 
+            color: #1a237e; 
+            padding: 12px 24px; 
+            border-radius: 4px; 
+            text-decoration: none; 
+            font-weight: 600; 
+            margin-right: 10px;
+        }
+        .cta-button:hover { opacity: 0.9; }
+        .problem { background: #f5f5f5; padding: 2rem; border-radius: 8px; margin-bottom: 2rem; }
+        .problem h2 { margin-bottom: 1rem; color: #1a237e; }
+        .solution { margin-bottom: 2rem; }
+        .solution h2 { margin-bottom: 1rem; color: #1a237e; }
+        .code-block { background: #282c34; color: #abb2bf; padding: 1rem; border-radius: 4px; overflow-x: auto; font-family: 'Courier New', monospace; font-size: 0.9rem; margin: 1rem 0; }
+        .footer { text-align: center; padding-top: 2rem; border-top: 1px solid #ddd; color: #666; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>Insider Trading Signals</h1>
+            <p class="tagline">Real-time insider buy/sell alerts from SEC Form 4 filings. Build trading strategies on insider activity.</p>
+            <a href="https://rapidapi.com/lulzasaur9192/api/sec-edgar-alerts?utm_source=intent-page&utm_medium=landing&utm_campaign=sec-edgar-retail-trader" class="cta-button">Get API Access</a>
+            <a href="https://www.postman.com/lulzasaur/collections/sec-edgar-alerts" class="cta-button" style="background: rgba(255,255,255,0.2); border: 1px solid white;">View Postman Collection</a>
+        </div>
+
+        <div class="problem">
+            <h2>The Opportunity: Insider Activity as Market Signal</h2>
+            <p>Executive insiders know company futures before public markets. Retail traders who spot insider buys early can capture outsized returns:</p>
+            <ul style="margin-left: 1.5rem; margin-top: 1rem;">
+                <li>CEOs and board members file Form 4 within 2 business days of trades</li>
+                <li>Insider buys often precede positive earnings surprises</li>
+                <li>Coordinated executive buying is rare and highly predictive</li>
+                <li>Public data—but hard to aggregate and alert on in real-time</li>
+            </ul>
+        </div>
+
+        <div class="solution">
+            <h2>The Solution: SEC EDGAR Alerts API</h2>
+            <p>Get real-time Form 4 filings parsed and categorized. Insider buys, sells, option exercises—instantly queryable.</p>
+            
+            <h3 style="margin-top: 1.5rem; margin-bottom: 0.5rem;">Quick Integration</h3>
+            <div class="code-block">
+curl -X GET "https://rapidapi.com/api/sec-edgar-alerts/insider-activity?ticker=TSLA&transaction_type=buy&limit=10" \
+  -H "Authorization: Bearer YOUR_API_KEY"
+            </div>
+
+            <h3 style="margin-top: 1.5rem; margin-bottom: 0.5rem;">Retail Trader Use Cases</h3>
+            <ul style="margin-left: 1.5rem;">
+                <li><strong>Real-time alerts</strong> — Get notified on CEO/CFO buys within seconds of filing</li>
+                <li><strong>Insider trading patterns</strong> — Track executives with historically profitable trades</li>
+                <li><strong>Coordinated buying signals</strong> — Flag when multiple executives buy simultaneously</li>
+                <li><strong>Option flow signals</strong> — Spot large options exercises by insiders</li>
+            </ul>
+        </div>
+
+        <div style="background: #efefef; padding: 2rem; border-radius: 8px; margin-bottom: 2rem; text-align: center;">
+            <h2 style="margin-bottom: 1rem;">Start Trading on Insider Signals</h2>
+            <p style="margin-bottom: 1rem;">Free tier: 100 API calls/month. Pro: Real-time webhooks on insider activity.</p>
+            <a href="https://rapidapi.com/lulzasaur9192/api/sec-edgar-alerts?utm_source=intent-page&utm_medium=cta&utm_campaign=sec-edgar-retail-trader" class="cta-button">Start Tracking</a>
+        </div>
+
+        <div class="footer">
+            <p>SEC EDGAR Alerts API • Real-time Form 4 Filings • Insider Trading Data • <a href="https://github.com/lulzasaur9192/sec-edgar-insider-alerts" style="color: #1a237e;">Source</a></p>
+        </div>
+    </div>
+</body>
+</html>

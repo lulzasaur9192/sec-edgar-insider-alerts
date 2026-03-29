@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insider Trading Alerts API — Research & Journalism</title>
+    <meta name="description" content="Get real-time insider trading alerts for research and journalism. API for financial journalists and analysts.">
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "SEC EDGAR Alerts API",
+        "description": "Insider trading alerts for journalists and research analysts"
+    }
+    </script>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+        .hero { background: linear-gradient(135deg, #1b5e20 0%, #558b2f 100%); color: white; padding: 3rem 2rem; border-radius: 8px; margin-bottom: 2rem; }
+        h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .tagline { font-size: 1.2rem; opacity: 0.9; margin-bottom: 2rem; }
+        .cta-button { 
+            display: inline-block; 
+            background: #fff; 
+            color: #1b5e20; 
+            padding: 12px 24px; 
+            border-radius: 4px; 
+            text-decoration: none; 
+            font-weight: 600; 
+            margin-right: 10px;
+        }
+        .cta-button:hover { opacity: 0.9; }
+        .problem { background: #f5f5f5; padding: 2rem; border-radius: 8px; margin-bottom: 2rem; }
+        .problem h2 { margin-bottom: 1rem; color: #1b5e20; }
+        .solution { margin-bottom: 2rem; }
+        .solution h2 { margin-bottom: 1rem; color: #1b5e20; }
+        .code-block { background: #282c34; color: #abb2bf; padding: 1rem; border-radius: 4px; overflow-x: auto; font-family: 'Courier New', monospace; font-size: 0.9rem; margin: 1rem 0; }
+        .footer { text-align: center; padding-top: 2rem; border-top: 1px solid #ddd; color: #666; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>Insider Trading Alerts for Journalists</h1>
+            <p class="tagline">Real-time insider trading alerts. Break stories about executive insider activity before others.</p>
+            <a href="https://rapidapi.com/lulzasaur9192/api/sec-edgar-alerts?utm_source=intent-page&utm_medium=landing&utm_campaign=sec-edgar-journalist" class="cta-button">Get API Access</a>
+            <a href="https://www.postman.com/lulzasaur/collections/sec-edgar-alerts" class="cta-button" style="background: rgba(255,255,255,0.2); border: 1px solid white;">View Postman Collection</a>
+        </div>
+
+        <div class="problem">
+            <h2>The Story Gap: Insider Trading Is News-Worthy</h2>
+            <p>Large insider transactions are often the best early signals of major corporate events:</p>
+            <ul style="margin-left: 1.5rem; margin-top: 1rem;">
+                <li>CEO selling ahead of negative announcements</li>
+                <li>Board members accumulating before M&A news</li>
+                <li>Insider sales volume spike = earnings warning signal</li>
+                <li>But you need to parse Form 4s to find these stories</li>
+            </ul>
+        </div>
+
+        <div class="solution">
+            <h2>The Solution: SEC EDGAR Alerts API</h2>
+            <p>Structured insider trading data. Query by company, executive title, transaction type. Get stories before they break.</p>
+            
+            <h3 style="margin-top: 1.5rem; margin-bottom: 0.5rem;">Quick Integration</h3>
+            <div class="code-block">
+curl -X GET "https://rapidapi.com/api/sec-edgar-alerts/insider-activity?ticker=TSLA&insider_title=CEO&transaction_type=sell&min_shares=10000" \
+  -H "Authorization: Bearer YOUR_API_KEY"
+            </div>
+
+            <h3 style="margin-top: 1.5rem; margin-bottom: 0.5rem;">Journalism & Research Use Cases</h3>
+            <ul style="margin-left: 1.5rem;">
+                <li><strong>Story alerts</strong> — Get notified on unusual insider activity at major companies</li>
+                <li><strong>Executive profiles</strong> — Track specific executives' trading patterns over time</li>
+                <li><strong>Trend analysis</strong> — Spot sector-wide insider buying/selling patterns</li>
+                <li><strong>Investigation support</strong> — Compile insider transaction history for analysis</li>
+            </ul>
+        </div>
+
+        <div style="background: #efefef; padding: 2rem; border-radius: 8px; margin-bottom: 2rem; text-align: center;">
+            <h2 style="margin-bottom: 1rem;">Find Your Next Story</h2>
+            <p style="margin-bottom: 1rem;">Free tier: 100 API calls/month. Journalist pricing available.</p>
+            <a href="https://rapidapi.com/lulzasaur9192/api/sec-edgar-alerts?utm_source=intent-page&utm_medium=cta&utm_campaign=sec-edgar-journalist" class="cta-button">Start Researching</a>
+        </div>
+
+        <div class="footer">
+            <p>SEC EDGAR Alerts API • Form 4 Trading Data • Journalist-Friendly API • <a href="https://github.com/lulzasaur9192/sec-edgar-insider-alerts" style="color: #1b5e20;">Source</a></p>
+        </div>
+    </div>
+</body>
+</html>
